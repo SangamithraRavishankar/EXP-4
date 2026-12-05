@@ -2,7 +2,7 @@
 
 | **Name:** | Sangamithra .R | **Reg. No.:** |26001739 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** |26ODJ153 |
+| **Date:** |27.11.26 | **Batch / Section:** |26ODJ153 |
 
 ---
 
